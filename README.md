@@ -30,3 +30,15 @@ A lightweight, zero-dependency Rust CLI tool for **Linux PCs** and **rooted Andr
    ```bash
    git clone [https://github.com/TU_USUARIO/wspotwifi.git](https://github.com/TU_USUARIO/wspotwifi.git)
    cd wspotwifi
+
+
+   Usage
+On Linux PC:
+
+Bash
+sudo wspotwifi
+On Android (Termux):
+
+Bash
+wspotwifi
+Press q, Esc, or Ctrl+C at any time to exit cleanly and restore terminal cursor state.
