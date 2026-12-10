@@ -1,4 +1,3 @@
-```markdown
 # wspotwifi
 
 A lightweight, zero-dependency Rust CLI tool for **Linux PCs** and **rooted Android devices (Termux)** that displays a real-time Wi-Fi signal leaderboard (`dBm`, signal quality bar, trend delta, band, channel, and BSSID) to help you physically locate the strongest Wi-Fi reception spot.
