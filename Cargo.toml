@@ -1,0 +1,15 @@
+[package]
+name = "wspotwifi"
+version = "0.1.0"
+edition = "2021"
+description = "Cross-platform real-time CLI Wi-Fi signal leaderboard for Linux PC and rooted Android (Termux)"
+license = "MIT"
+repository = "https://github.com/TU_USUARIO/wspotwifi"
+keywords = ["wifi", "linux", "termux", "rust", "scanner"]
+categories = ["command-line-utilities", "network-programming"]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
